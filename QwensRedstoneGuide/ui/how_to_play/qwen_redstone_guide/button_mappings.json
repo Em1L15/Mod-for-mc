@@ -1,0 +1,21 @@
+{
+  "namespace": "qwens_redstone",
+  "button_mappings": {
+    "#cancel_button": {
+      "mappings": [
+        {
+          "input_type": "gamepad",
+          "buttons": ["button_b"]
+        }
+      ]
+    },
+    "#back_button": {
+      "mappings": [
+        {
+          "input_type": "gamepad",
+          "buttons": ["button_b"]
+        }
+      ]
+    }
+  }
+}

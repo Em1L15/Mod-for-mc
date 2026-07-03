@@ -1,0 +1,60 @@
+{
+  "namespace": "qwens_redstone",
+  "beginner_category@how_to_play.category_section": {
+    "$category_name": "Başlangıç",
+    "$category_icon": "textures/ui/redstone_dust_icon",
+    "$entries": [
+      ["@qwens_redstone.redstone_dust_entry"],
+      ["@qwens_redstone.redstone_torch_entry"],
+      ["@qwens_redstone.repeater_entry"],
+      ["@qwens_redstone.comparator_entry"],
+      ["@qwens_redstone.observer_entry"],
+      ["@qwens_redstone.lever_entry"],
+      ["@qwens_redstone.button_entry"],
+      ["@qwens_redstone.pressure_plate_entry"],
+      ["@qwens_redstone.simple_wiring_entry"],
+      ["@qwens_redstone.simple_circuits_entry"]
+    ]
+  },
+
+  "medium_category@how_to_play.category_section": {
+    "$category_name": "Orta Seviye",
+    "$category_icon": "textures/ui/redstone_lamp_icon",
+    "$entries": [
+      ["@qwens_redstone.and_gate_entry"],
+      ["@qwens_redstone.or_gate_entry"],
+      ["@qwens_redstone.not_gate_entry"],
+      ["@qwens_redstone.xor_gate_entry"],
+      ["@qwens_redstone.pulse_entry"],
+      ["@qwens_redstone.clock_entry"],
+      ["@qwens_redstone.t_flip_flop_entry"],
+      ["@qwens_redstone.binary_entry"],
+      ["@qwens_redstone.signal_strength_entry"],
+      ["@qwens_redstone.timing_entry"],
+      ["@qwens_redstone.compact_wiring_entry"]
+    ]
+  },
+
+  "expert_category@how_to_play.category_section": {
+    "$category_name": "Uzman",
+    "$category_icon": "textures/ui/command_block_icon",
+    "$entries": [
+      ["@qwens_redstone.memory_entry"],
+      ["@qwens_redstone.register_entry"],
+      ["@qwens_redstone.ram_entry"],
+      ["@qwens_redstone.rom_entry"],
+      ["@qwens_redstone.bus_entry"],
+      ["@qwens_redstone.decoder_entry"],
+      ["@qwens_redstone.encoder_entry"],
+      ["@qwens_redstone.alu_entry"],
+      ["@qwens_redstone.cpu_logic_entry"],
+      ["@qwens_redstone.screen_logic_entry"],
+      ["@qwens_redstone.binary_display_entry"],
+      ["@qwens_redstone.chunk_loading_effects_entry"],
+      ["@qwens_redstone.update_order_entry"],
+      ["@qwens_redstone.quasi_connectivity_entry"],
+      ["@qwens_redstone.zero_tick_history_entry"],
+      ["@qwens_redstone.technical_mechanics_entry"]
+    ]
+  }
+}

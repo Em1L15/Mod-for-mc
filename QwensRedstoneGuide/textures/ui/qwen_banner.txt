@@ -1,0 +1,32 @@
+QWEN BANNER - 320x64 Pixel Art (Minecraft How To Play Banner Boyutu)
+Renk Paleti: Kırmızı (#C83232), Koyu Gri (#4A4A4A), Beyaz (#FFFFFF)
+
+Banner Tasarımı:
+- Kırmızı gradyan arka plan
+- "QWEN'S REDSTONE GUIDE" yazısı
+- Kızıltaş desenleri ve devre şemaları
+- Minecraft stili pixel art
+
+ASCII Temsili (genişlik kısaltılmış):
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGR
+RRGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWR
+RRGW QQQQQQ   W   W  EEEEE  N   N    ' SSSS   RRRR   EEEEE  DDDD   SSSS  TTTT WR
+RRGW Q   Q   W W   E      NN  N   S       S  R   R  E      D   D  S   S   T  T WR
+RRGW Q   Q   W W   EEEE   N N N    SSSS      RRRR   EEEE   D   D   SSSS    T  T WR
+RRGW QQQQQQ  W W   E      N  NN        S     R R    E      D   D      S   T  T WR
+RRGW Q      WWWWW  EEEEE  N   N   SSSS      R  R   EEEEE  DDDD   SSSS    T  T WR
+RRGW                                                                    T  T WR
+RRGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWR
+RRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+
+R = Kırmızı (#C83232)
+G = Gradyan kırmızı (#962424 → #C83232)
+W = Beyaz (#FFFFFF)
+Q = Qwen vurgusu (#E04848)
+
+Alt Süsleme:
+- Kızıltaş tozu deseni (dalgalı çizgiler)
+- Meşale ve tekrarlayıcı ikonları
+- Kapı şemaları (AND, OR, NOT sembolleri)

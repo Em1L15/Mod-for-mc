@@ -1,0 +1,6 @@
+{
+  "namespace": "qwens_redstone",
+  "qwen_redstone_guide_root_panel@how_to_play.root_panel": {
+    "$how_to_play_data": "qwens_redstone.qwen_redstone_guide"
+  }
+}

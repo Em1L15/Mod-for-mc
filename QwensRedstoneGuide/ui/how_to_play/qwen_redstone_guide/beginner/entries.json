@@ -1,0 +1,167 @@
+{
+  "namespace": "qwens_redstone",
+
+  "dust_entry@how_to_play.entry_page": {
+    "$entry_title": "Redstone Tozu (Dust)",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "Redstone tozu, Minecraft'taki temel iletim malzemesidir. Madenlerden (Y seviyesi 0-15) elde edilir. 15 blok mesafeye kadar sinyal iletebilir ve her blokta sinyal gücü 1 azalır. Yatay ve dikey olarak yerleştirilebilir.",
+      "",
+      "§6§lNASIL YAPILIR?§r",
+      "1. Demir kazma ile redstone cevherini kazın (Y=0-15).",
+      "2. Elde edilen tozu zemin üzerine sağ tıklayarak yerleştirin.",
+      "3. Komşu tozlar otomatik bağlanır, + şeklinde yayılır.",
+      "4. 15 blok sonra sinyal zayıflar, repeater ile güçlendirin.",
+      "",
+      "§e💡 İPUCU:§r Sağ tık ile + ve • (nokta) arasında geçiş yapabilirsiniz.",
+      "",
+      "§6§lUYGULAMA: BASİT LAMBA DEVRESİ§r",
+      "Malzemeler: Kol + Toz + Redstone Lambası",
+      "Yapım: Kol → Toz → Lamba",
+      "Çalışma: Kol açıkken lamba yanar, kapalıyken söner."
+    ],
+    "$entry_image": "textures/ui/redstone_dust_diagram"
+  },
+
+  "torch_entry@how_to_play.entry_page": {
+    "$entry_title": "Redstone Meşalesi (Torch)",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "Sürekli güç kaynağıdır. Üzerine gelen sinyal ile söner (NOT gate davranışı). Duvarlara ve blokların üzerine yerleştirilebilir. Yanan meşale 15 güç seviyesi verir. Güçlü güç kaynağıdır, komşu blokları güçlendirir.",
+      "",
+      "§6§lNASIL YAPILIR?§r",
+      "1. 1x Çubuk + 1x Redstone Tozu = Redstone Meşalesi.",
+      "2. Bloğun üstüne veya yan yüzeyine yerleştirin.",
+      "3. Meşale bloğun üstüne güç verir (güçlü güç).",
+      "4. Yan bloğa güç vermez, sadece toza güç verir.",
+      "",
+      "§e💡 NOT GATE:§r Meşalenin üzerine toz koyun, toz aktif olunca meşale söner.",
+      "",
+      "§6§lUYGULAMA: OTOMATİK GECE LAMBASI§r",
+      "Malzemeler: Günışığı Sensörü + NOT Gate (Meşale) + Lamba",
+      "Çalışma: Gece olunca sensör kapalı, meşale yanar, lamba açılır."
+    ],
+    "$entry_image": "textures/ui/redstone_torch_diagram"
+  },
+
+  "repeater_entry@how_to_play.entry_page": {
+    "$entry_title": "Redstone Tekrarlayıcı (Repeater)",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "Sinyal güçlendirici ve geciktirici olarak çalışır. Sinyali 15 seviyesine yeniler. 1-4 tik arası gecikme ayarlanabilir (0.1-0.4 saniye). Yön duyarlıdır, sadece bir yöne iletim yapar. Kilitleme modu vardır.",
+      "",
+      "§6§lNASIL YAPILIR?§r",
+      "1. 3x Taş + 2x Redstone Meşalesi + 1x Redstone Tozu = Repeater.",
+      "2. Repeater'ı sinyal yönüne göre yerleştirin (ok yönüne dikkat!).",
+      "3. Sağ tık ile gecikme ayarı: 1 tik (hızlı) → 4 tik (yavaş).",
+      "4. Kilitleme: Yan repeater aktifken ana repeater kilitlenir.",
+      "",
+      "§e💡 İPUCU:§r Ardışık repeater'lar ile uzun gecikme hatları oluşturabilirsiniz.",
+      "",
+      "§6§lUYGULAMA: GECİKMELİ KAPI§r",
+      "Malzemeler: Basınç Plakası + Repeater (4 tik) + Pistona bağlı Kapı",
+      "Çalışma: Plakaya basınca 0.4 saniye gecikme sonra kapı açılır."
+    ],
+    "$entry_image": "textures/ui/repeater_diagram"
+  },
+
+  "comparator_entry@how_to_play.entry_page": {
+    "$entry_title": "Redstone Karşılaştırıcı (Comparator)",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "İki sinyali karşılaştırır ve farkını çıkarır. Konteyner doluluk oranını ölçer. Çıkış sinyali gücü, girişlerin farkına göre değişir. Çıkarma modu ve karşılaştırma modu vardır. Hopper ve dropper kontrolünde kullanılır.",
+      "",
+      "§6§lNASIL YAPILIR?§r",
+      "1. 3x Taş + 3x Nether Quartz + 1x Redstone Meşalesi = Comparator.",
+      "2. Arka giriş (A) ve yan giriş (B) olarak iki giriş vardır.",
+      "3. Karşılaştırma modu: A > B ise çıkış = A, değilse 0.",
+      "4. Çıkarma modu: Sağ tık ile, çıkış = A - B (sadece A > B ise).",
+      "5. Konteyner ölçüm: Sandık/hopper üzerine koyun, doluluk = sinyal gücü."
+    ],
+    "$entry_image": "textures/ui/comparator_diagram"
+  },
+
+  "observer_entry@how_to_play.entry_page": {
+    "$entry_title": "Gözlemci (Observer)",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "Blok durumu değişikliklerini algılar. Ön yüzeye bakan taraf değişiklikleri tespit eder. 1 redstone tik gecikme ile tepki verir. BUD (Block Update Detector) yerine geçer. Uçan makineler ve otomatik farm sistemlerinde kullanılır.",
+      "",
+      "§6§lNASIL YAPILIR?§r",
+      "1. 6x Çakıl Taşı + 2x Redstone Tozu + 1x Nether Quartz = Observer.",
+      "2. Yüzü (göz simgesi) gözlemek istediğiniz bloğa bakacak şekilde yerleştirin.",
+      "3. Arka yüzden 1 tiklik 15 güçlü sinyal çıkar.",
+      "4. İki observer birbirine bakarsa = hızlı clock (1 tik periyot).",
+      "",
+      "§e💡 İPUCU:§r Uçan makinelerde, otomatik farm'larda ve BUD switch olarak kullanılır."
+    ],
+    "$entry_image": "textures/ui/observer_diagram"
+  },
+
+  "lever_button_entry@how_to_play.entry_page": {
+    "$entry_title": "Kolon (Lever) ve Düğme (Button)",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "Kolon: Manuel güç kaynağıdır. Sağ tık ile açılıp kapatılır. 15 güç seviyesi üretir.",
+      "Düğme: Geçici güç kaynağıdır. Taş düğme 10 tik (1 saniye), ahşap düğme 15 tik (1.5 saniye) aktif kalır.",
+      "",
+      "§6§lNASIL YAPILIR?§r",
+      "1. Kolon = 1x Çubuk + 1x Taş Tuğla / Düğme = 1x Taş veya 1x Plank.",
+      "2. Kolon: Bloğun üstüne, yan yüzeyine veya altına yerleştirin.",
+      "3. Düğme: Sadece bloğun üstüne yerleştirilir.",
+      "4. Kolon kalıcı güç, düğme geçici güç verir.",
+      "",
+      "§e💡 İPUCU:§r Düğme + repeater = darbe (pulse) üretimi."
+    ],
+    "$entry_image": "textures/ui/lever_button_diagram"
+  },
+
+  "pressure_plate_entry@how_to_play.entry_page": {
+    "$entry_title": "Basınç Plakası (Pressure Plate)",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "Varlık algılayıcı güç kaynağıdır. Taş plaka sadece oyuncu ve mobları algılar. Ahşap plaka her şeyi (eşyalar dahil) algılar. Ağırlığa duyarlı altın ve demir plakalar vardır. Sinyal gücü üzerindeki varlık sayısına göre değişir.",
+      "",
+      "§6§lNASIL YAPILIR?§r",
+      "1. Taş/Ahşap = 2x aynı blok / Ağırlıklı = Demir/Altın bloğu.",
+      "2. Zemin üzerine yerleştirin.",
+      "3. Üzerine varlık basınca sinyal verir.",
+      "4. Sinyal gücü üzerindeki varlık sayısına/ağırlığına göre değişir.",
+      "",
+      "§e💡 İPUCU:§r Gizli kapılar, otomatik aydınlatma ve güvenlik sistemlerinde kullanılır."
+    ],
+    "$entry_image": "textures/ui/pressure_plate_diagram"
+  },
+
+  "wiring_entry@how_to_play.entry_page": {
+    "$entry_title": "Basit Kablolama",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "Redstone devrelerinin omurgasıdır. Tozlar birbirine otomatik bağlanır ancak yanlış bağlantılar karmaşaya yol açabilir.",
+      "",
+      "§6§lTEKNİKLER:§r",
+      "1. Düz Hat: Tozları yan yana dizerek sinyal taşıyın (max 15 blok).",
+      "2. Dikey İletim: Blokların üzerine basamak gibi toz koyarak yukarı taşıyın.",
+      "3. İzolasyon: Tozların istenmeyen yönlere bağlanmasını önlemek için '•' (nokta) modunu kullanın.",
+      "",
+      "§e💡 İPUCU:§r Kabloların birbirine karışmaması için tam blokları bariyer olarak kullanın."
+    ],
+    "$entry_image": "textures/ui/wiring_diagram"
+  },
+
+  "circuits_entry@how_to_play.entry_page": {
+    "$entry_title": "Basit Devreler",
+    "$entry_content": [
+      "§6§lTEMEL BİLGİ§r",
+      "Temel bileşenleri birleştirerek işlevsel sistemler kurma sanatıdır.",
+      "",
+      "§6§lÖRNEKLER:§r",
+      "1. Kapı Kontrolü: Kol → Toz → Demir Kapı.",
+      "2. Uyarı Sistemi: Basınç Plakası → Toz → Not Bloğu/Lamba.",
+      "3. Ters Mantık: Kol → Toz → Meşale (Üzerinde) → Çıkış (Kol açıkken çıkış kapalı).",
+      "",
+      "§e💡 ÖNERİ:§r Küçük devreleri test etmek için yaratıcı modda düz bir zemin kullanın."
+    ],
+    "$entry_image": "textures/ui/circuits_diagram"
+  }
+}
