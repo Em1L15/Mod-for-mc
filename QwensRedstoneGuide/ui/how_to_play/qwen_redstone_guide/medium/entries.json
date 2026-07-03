@@ -1,0 +1,186 @@
+{
+  "namespace": "qwens_redstone",
+
+  "and_gate_entry@how_to_play.entry_page": {
+    "$entry_title": "AND Kapısı (VE)",
+    "$entry_content": [
+      "AND kapısı tüm girişler aktif olduğunda çıkış verir.",
+      "",
+      "§6Doğruluk Tablosu:",
+      "A | B | Çıkış",
+      "0 | 0 |   0",
+      "0 | 1 |   0",
+      "1 | 0 |   0",
+      "1 | 1 |   1",
+      "",
+      "§6Kullanım:",
+      "Birden fazla koşulun aynı anda sağlanması gereken durumlarda kullanılır."
+    ],
+    "$entry_image": "textures/ui/and_gate_diagram"
+  },
+
+  "or_gate_entry@how_to_play.entry_page": {
+    "$entry_title": "OR Kapısı (VEYA)",
+    "$entry_content": [
+      "OR kapısı herhangi bir giriş aktif olduğunda çıkış verir.",
+      "",
+      "§6Doğruluk Tablosu:",
+      "A | B | Çıkış",
+      "0 | 0 |   0",
+      "0 | 1 |   1",
+      "1 | 0 |   1",
+      "1 | 1 |   1",
+      "",
+      "§6Kullanım:",
+      "Koşullardan herhangi biri sağlandığında aktivasyon gereken durumlarda kullanılır."
+    ],
+    "$entry_image": "textures/ui/or_gate_diagram"
+  },
+
+  "not_gate_entry@how_to_play.entry_page": {
+    "$entry_title": "NOT Kapısı (DEĞİL)",
+    "$entry_content": [
+      "NOT kapısı girişi tersine çevirir.",
+      "",
+      "§6Doğruluk Tablosu:",
+      "Giriş | Çıkış",
+      "  0   |   1",
+      "  1   |   0",
+      "",
+      "§6Yapım:",
+      "Bir kızıltaş meşalesi ile kolayca yapılabilir. Giriş meşaleyi kapatır, çıkış aktif olur."
+    ],
+    "$entry_image": "textures/ui/not_gate_diagram"
+  },
+
+  "xor_gate_entry@how_to_play.entry_page": {
+    "$entry_title": "XOR Kapısı (Özel VEYA)",
+    "$entry_content": [
+      "XOR kapısı sadece bir giriş aktif olduğunda çıkış verir.",
+      "",
+      "§6Doğruluk Tablosu:",
+      "A | B | Çıkış",
+      "0 | 0 |   0",
+      "0 | 1 |   1",
+      "1 | 0 |   1",
+      "1 | 1 |   0",
+      "",
+      "§6Kullanım:",
+      "İki noktadan kontrol edilen ışık anahtarları ve toplama işlemlerinde kullanılır."
+    ],
+    "$entry_image": "textures/ui/xor_gate_diagram"
+  },
+
+  "pulse_entry@how_to_play.entry_page": {
+    "$entry_title": "Pulse (Darbe)",
+    "$entry_content": [
+      "Pulse, kısa süreli sinyal demetidir.",
+      "",
+      "§6Türler:",
+      "• Kısa Pulse: 1-2 tick",
+      "• Uzun Pulse: 5+ tick",
+      "• Pulse Sınırlayıcı: Uzun sinyali kısaltır",
+      "",
+      "§6Kullanım:",
+      "Pistonların geri çekilmesi, dispensers ve belirli zamanlamalar için kullanılır."
+    ],
+    "$entry_image": "textures/ui/pulse_diagram"
+  },
+
+  "clock_entry@how_to_play.entry_page": {
+    "$entry_title": "Clock (Saat Devresi)",
+    "$entry_content": [
+      "Clock devreleri sürekli pulse üretir.",
+      "",
+      "§6Türler:",
+      "• Hızlı Clock: 3-5 tick döngü",
+      "• Yavaş Clock: 10+ tick döngü",
+      "• Değişken Clock: Ayarlanabilir hız",
+      "",
+      "§6Uyarı:",
+      "Çok hızlı clock'lar (1-2 tick) oyunun güncelleme hızını aşabilir ve istenmeyen davranışlara neden olabilir."
+    ],
+    "$entry_image": "textures/ui/clock_diagram"
+  },
+
+  "t_flip_flop_entry@how_to_play.entry_page": {
+    "$entry_title": "T Flip Flop",
+    "$entry_content": [
+      "T Flip Flop her girişte durumunu değiştirir.",
+      "",
+      "§6Özellikler:",
+      "• Her pulse'da açılır/kapanır",
+      "• Durum hafızası vardır",
+      "• Toggle anahtarı olarak çalışır",
+      "",
+      "§6Kullanım:",
+      "Tek butonla açılıp kapanan kapılar ve durum değiştirme sistemlerinde kullanılır."
+    ],
+    "$entry_image": "textures/ui/t_flip_flop_diagram"
+  },
+
+  "binary_entry@how_to_play.entry_page": {
+    "$entry_title": "Binary (İkili Sistem)",
+    "$entry_content": [
+      "Kızıltaş ikili (binary) sistemle çalışır.",
+      "",
+      "§6Temel Bilgiler:",
+      "• 0 = Kapalı, 1 = Açık",
+      "• Her tel 1 bit taşır",
+      "• 8 bit = 1 byte",
+      "",
+      "§6Sayı Sistemi:",
+      "0000 = 0, 0001 = 1, 0010 = 2, 0011 = 3",
+      "0100 = 4, 0101 = 5, 0110 = 6, 0111 = 7"
+    ],
+    "$entry_image": "textures/ui/binary_diagram"
+  },
+
+  "signal_strength_entry@how_to_play.entry_page": {
+    "$entry_title": "Sinyal Gücü",
+    "$entry_content": [
+      "Kızıltaş sinyalleri 0-15 arası değer alabilir.",
+      "",
+      "§6Kaynaklar:",
+      "• Meşale/Kol: 15",
+      "• Karşılaştırıcı: Konteyner doluluğuna göre",
+      "• Algılayıcı Ray: Hıza göre",
+      "",
+      "§6Zayıflama:",
+      "Her blokta 1 azalır. 15 blok sonra sinyal kaybolur."
+    ],
+    "$entry_image": "textures/ui/signal_strength_diagram"
+  },
+
+  "timing_entry@how_to_play.entry_page": {
+    "$entry_title": "Zamanlama",
+    "$entry_content": [
+      "Kızıltaş zamanlaması tick bazlıdır.",
+      "",
+      "§6Birimler:",
+      "• 1 tick = 0.1 saniye",
+      "• 20 tick = 1 saniye",
+      "• Tekrarlayıcı: 1-4 tick gecikme",
+      "",
+      "§6Hesaplama:",
+      "Devre gecikmelerini hesaplarken her bileşenin gecikmesini ekleyin."
+    ],
+    "$entry_image": "textures/ui/timing_diagram"
+  },
+
+  "compact_wiring_entry@how_to_play.entry_page": {
+    "$entry_title": "Kompakt Kablolama",
+    "$entry_content": [
+      "Alan tasarrufu sağlayan kablolama teknikleri.",
+      "",
+      "§6İpuçları:",
+      "• Dikey alanı kullanın",
+      "• Katmanlı tasarım yapın",
+      "• Blokların içinden geçirin",
+      "",
+      "§6Teknikler:",
+      "Merdiven yerleşimi, pistonlu uzatmalar ve çok katmanlı devreler."
+    ],
+    "$entry_image": "textures/ui/compact_wiring_diagram"
+  }
+}
